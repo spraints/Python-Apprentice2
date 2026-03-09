@@ -14,4 +14,3 @@ pip install -r requirements.txt
 
 # Put a newline in the prompt to make it easier to read.
 echo "export PYTHONPATH=$(pwd)/.lib/:$PYTHONPATH" >> ~/.bashrc
-
