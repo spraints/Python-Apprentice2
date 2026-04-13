@@ -26,7 +26,7 @@ def set_background_image(window, image_name):
 
     image = Image.open(image_path)
     
-    window.setup(image.width, image.height, startx=-10, starty=10)
+    window.setup(image.width, image.height, startx=10, starty=10)
     window.bgpic(image_path)
 
 # Set up the screen
